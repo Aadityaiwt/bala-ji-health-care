@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.nav-outer {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(170, 115, 115);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    position: fixed;
+}
+
+.nav-outer img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.nav-outer ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 40px;
+}
+
+.nav-outer ul li {
+    text-decoration: none;
+    font-style: 25px;
+    cursor: pointer;
+}
+
+.nav-outer button {
+    height: 50px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: rgb(170, 115, 115);
+    border: 1px solid;
+    cursor: pointer;
+}
+
+/* about */
+
+.about {
+    height: 700px;
+    width: 100%;
+    background-color: #876161;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-image {
+    height: 550px;
+    width: 600px;
+    border-radius: 10px;
+    border: 1px solid;
+}
+
+.about-image img {
+    height: 100%;
+    width: 100%;
+    
+}
+
+.about-para {
+    height: 550px;
+    width: 600px;
+}
+
+.about-para h1 {
+    font-size: 20px;
+    text-align: center;
+}
+
+.about-para p {
+    height: 100%;
+    width: 100%;
+    font-size: 20px;
+    color: #fff;
+    padding: 30px;
+}
+
+
+/* service */
+
+.service-outer {
+    height: 100vh;
+    width: 100%;
+    background-color: #876161;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    gap: 0;
+}
+
+.card {
+    height: 200px;
+    width: 250px;
+    background-color: rgb(186, 144, 186);
+    border-radius: 20px;
+    border: 1px solid;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.product {
+    height: 100%;
+    width: 70px;
+}
+
